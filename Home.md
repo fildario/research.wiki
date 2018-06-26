@@ -17,6 +17,7 @@
 * [Accessing Data with Neo4j - Spring](https://spring.io/guides/gs/accessing-data-neo4j/)
 * [Dataset: Movie Database - Neo4j](https://neo4j.com/developer/movie-database/)
 * [Neo4j and ElasticSearch](https://neo4j.com/developer/elastic-search/)
+* [Import Data Into Neo4j](https://neo4j.com/developer/guide-importing-data-and-etl/)
 
 ## Misc
 * [Letterboxd](https://letterboxd.com/)
