@@ -19,6 +19,7 @@
 * [Dataset: Movie Database - Neo4j](https://neo4j.com/developer/movie-database/)
 * [Neo4j and ElasticSearch](https://neo4j.com/developer/elastic-search/)
 * [Import Data Into Neo4j](https://neo4j.com/developer/guide-importing-data-and-etl/)
+* [Getting Started with Graph Databases using Neo4j](https://neo4j.com/graphacademy/online-training/getting-started-graph-databases-using-neo4j/part-1/)
 
 ## Misc
 * [Letterboxd](https://letterboxd.com/)
