@@ -7,6 +7,7 @@
 * [Spring Data Elasticsearch](https://docs.spring.io/spring-data/elasticsearch/docs/current/reference/html/)
 * [Spring Data Neo4j](https://projects.spring.io/spring-data-neo4j/)
 * [Spring Data Neo4j #2](https://neo4j.com/developer/spring-data-neo4j/)
+* [Spring Restbucks](https://github.com/olivergierke/spring-restbucks)
 
 ## Database
 * [Neo4j Developer Manual](https://neo4j.com/docs/developer-manual/current/)
