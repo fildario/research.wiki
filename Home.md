@@ -24,3 +24,4 @@
 * [Letterboxd](https://letterboxd.com/)
 * [Data Model for the Internet Movie Database (IMDB)](http://www.databaseanswers.org/data_models/imdb/print_version.htm)
 * [(COURSE)Getting Started with Graph Databases using Neo4j](https://neo4j.com/graphacademy/online-training/getting-started-graph-databases-using-neo4j/part-1/)
+* [Design Patterns](https://www.oodesign.com/)
